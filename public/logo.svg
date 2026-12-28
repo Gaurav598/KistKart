@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="kk-bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B46FF"/>
+      <stop offset="55%" stop-color="#6B21DB"/>
+      <stop offset="100%" stop-color="#35107F"/>
+    </linearGradient>
+    <linearGradient id="kk-bar" x1="73" y1="92" x2="84" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <radialGradient id="kk-glow" cx="30%" cy="18%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#kk-bg)"/>
+  <rect width="128" height="128" rx="30" fill="url(#kk-glow)"/>
+  <path d="M46 46V39C46 29.0589 54.0589 21 64 21C73.9411 21 82 29.0589 82 39V46" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M29 48C29 43.5817 32.5817 40 37 40H91C95.4183 40 99 43.5817 99 48L94 94C93.2 101.4 87 107 79.5 107H48.5C41 107 34.8 101.4 34 94L29 48Z" fill="#FFFFFF"/>
+  <rect x="44" y="79" width="11" height="16" rx="4.5" fill="#8B5CF6"/>
+  <rect x="58.5" y="67" width="11" height="28" rx="4.5" fill="#5B21B6"/>
+  <rect x="73" y="54" width="11" height="41" rx="4.5" fill="url(#kk-bar)"/>
+</svg>
